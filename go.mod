@@ -1,6 +1,6 @@
 module pod-event-logger
 
-go 1.26.0
+go 1.23.0
 
 require (
 	k8s.io/api v0.36.1
